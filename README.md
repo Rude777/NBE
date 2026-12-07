@@ -9,7 +9,7 @@ This repository contains the Python script used in the current analytical workfl
 
 ## Environment
 
-Tested with Python 3.7.16.
+Tested with Python 3.12.7.
 
 Install dependencies with:
 
